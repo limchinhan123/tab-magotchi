@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Tab-magotchi",
+  "description": "A toolbar pet that reacts to tab clutter and rewards tab cleanup.",
+  "version": "0.1.0",
+  "permissions": ["tabs", "storage"],
+  "action": {
+    "default_title": "Open Tab-magotchi"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
